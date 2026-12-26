@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="840" height="440" rx="14" fill="#0d1a42"/>
-<text x="36" y="60" font-size="32" fill="#fff" font-weight="700">40</text>
+<text x="36" y="60" font-size="32" fill="#fff" font-weight="700">42</text>
 <text x="36" y="82" font-size="14" fill="#c3cdf2" >contributions in the last year</text>
-<text x="286" y="60" font-size="32" fill="#fff" font-weight="700">6</text>
+<text x="286" y="60" font-size="32" fill="#fff" font-weight="700">7</text>
 <text x="286" y="82" font-size="14" fill="#c3cdf2" >public repositories</text>
 <rect x="36.0" y="110.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2025-12-21: 0</title></rect>
 <rect x="36.0" y="124.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2025-12-22: 0</title></rect>
@@ -310,8 +310,8 @@
 <rect x="659.5" y="139.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-20: 0</title></rect>
 <rect x="659.5" y="153.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-21: 0</title></rect>
 <rect x="659.5" y="168.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-22: 0</title></rect>
-<rect x="659.5" y="182.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-23: 0</title></rect>
-<rect x="659.5" y="197.0" width="11.5" height="11.5" rx="2.5" fill="#ffe45c"><title>2026-10-24: 7</title></rect>
+<rect x="659.5" y="182.5" width="11.5" height="11.5" rx="2.5" fill="#94894e"><title>2026-10-23: 1</title></rect>
+<rect x="659.5" y="197.0" width="11.5" height="11.5" rx="2.5" fill="#ffe45c"><title>2026-10-24: 6</title></rect>
 <rect x="674.0" y="110.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-25: 0</title></rect>
 <rect x="674.0" y="124.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-26: 0</title></rect>
 <rect x="674.0" y="139.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-10-27: 0</title></rect>
@@ -374,42 +374,42 @@
 <rect x="790.0" y="153.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-12-23: 0</title></rect>
 <rect x="790.0" y="168.0" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-12-24: 0</title></rect>
 <rect x="790.0" y="182.5" width="11.5" height="11.5" rx="2.5" fill="#1b2a5c"><title>2026-12-25: 0</title></rect>
-<rect x="790.0" y="197.0" width="11.5" height="11.5" rx="2.5" fill="#ffe45c"><title>2026-12-26: 23</title></rect>
+<rect x="790.0" y="197.0" width="11.5" height="11.5" rx="2.5" fill="#ffe45c"><title>2026-12-26: 25</title></rect>
 <text x="36" y="260" font-size="17" fill="#fff" font-weight="600">Most used languages</text>
-<rect x="36.0" y="278" width="209.3" height="12" fill="#ffe45c"/>
+<rect x="36.0" y="278" width="210.9" height="12" fill="#ffe45c"/>
 <circle cx="42" cy="317" r="5" fill="#ffe45c"/>
-<text x="56" y="322" font-size="14" fill="#c3cdf2" >Python 59.8%</text>
-<rect x="245.3" y="278" width="87.9" height="12" fill="#9fb2ff"/>
+<text x="56" y="322" font-size="14" fill="#c3cdf2" >Python 60.3%</text>
+<rect x="246.9" y="278" width="86.9" height="12" fill="#9fb2ff"/>
 <circle cx="222" cy="317" r="5" fill="#9fb2ff"/>
-<text x="236" y="322" font-size="14" fill="#c3cdf2" >JavaScript 25.1%</text>
-<rect x="333.2" y="278" width="21.5" height="12" fill="#5ad1a5"/>
+<text x="236" y="322" font-size="14" fill="#c3cdf2" >JavaScript 24.8%</text>
+<rect x="333.8" y="278" width="21.2" height="12" fill="#5ad1a5"/>
 <circle cx="42" cy="347" r="5" fill="#5ad1a5"/>
 <text x="56" y="352" font-size="14" fill="#c3cdf2" >HTML 6.1%</text>
-<rect x="354.7" y="278" width="14.6" height="12" fill="#ff9b71"/>
+<rect x="355.1" y="278" width="14.4" height="12" fill="#ff9b71"/>
 <circle cx="222" cy="347" r="5" fill="#ff9b71"/>
-<text x="236" y="352" font-size="14" fill="#c3cdf2" >TypeScript 4.2%</text>
-<rect x="369.3" y="278" width="13.0" height="12" fill="#d59bf6"/>
+<text x="236" y="352" font-size="14" fill="#c3cdf2" >TypeScript 4.1%</text>
+<rect x="369.5" y="278" width="12.8" height="12" fill="#d59bf6"/>
 <circle cx="42" cy="377" r="5" fill="#d59bf6"/>
 <text x="56" y="382" font-size="14" fill="#c3cdf2" >CSS 3.7%</text>
-<rect x="382.2" y="278" width="3.8" height="12" fill="#7f8bb8"/>
+<rect x="382.3" y="278" width="3.7" height="12" fill="#7f8bb8"/>
 <circle cx="222" cy="377" r="5" fill="#7f8bb8"/>
 <text x="236" y="382" font-size="14" fill="#c3cdf2" >Other 1.1%</text>
 <text x="450" y="260" font-size="17" fill="#fff" font-weight="600">I commit most in the daytime</text>
 <text x="450" y="292" font-size="14" fill="#c3cdf2" >Morning 6–12</text>
 <rect x="570" y="282" width="170" height="10" rx="5" fill="#1b2a5c"/>
-<rect x="570" y="282" width="7.7" height="10" rx="5" fill="#ffe45c"/>
-<text x="804" y="292" font-size="14" fill="#fff" text-anchor="end">5%</text>
+<rect x="570" y="282" width="7.4" height="10" rx="5" fill="#ffe45c"/>
+<text x="804" y="292" font-size="14" fill="#fff" text-anchor="end">4%</text>
 <text x="450" y="322" font-size="14" fill="#c3cdf2" >Daytime 12–18</text>
 <rect x="570" y="312" width="170" height="10" rx="5" fill="#1b2a5c"/>
-<rect x="570" y="312" width="115.9" height="10" rx="5" fill="#ffe45c"/>
-<text x="804" y="322" font-size="14" fill="#fff" text-anchor="end">68%</text>
+<rect x="570" y="312" width="110.9" height="10" rx="5" fill="#ffe45c"/>
+<text x="804" y="322" font-size="14" fill="#fff" text-anchor="end">65%</text>
 <text x="450" y="352" font-size="14" fill="#c3cdf2" >Evening 18–24</text>
 <rect x="570" y="342" width="170" height="10" rx="5" fill="#1b2a5c"/>
-<rect x="570" y="342" width="38.6" height="10" rx="5" fill="#ffe45c"/>
-<text x="804" y="352" font-size="14" fill="#fff" text-anchor="end">23%</text>
+<rect x="570" y="342" width="44.3" height="10" rx="5" fill="#ffe45c"/>
+<text x="804" y="352" font-size="14" fill="#fff" text-anchor="end">26%</text>
 <text x="450" y="382" font-size="14" fill="#c3cdf2" >Night 0–6</text>
 <rect x="570" y="372" width="170" height="10" rx="5" fill="#1b2a5c"/>
-<rect x="570" y="372" width="7.7" height="10" rx="5" fill="#ffe45c"/>
-<text x="804" y="382" font-size="14" fill="#fff" text-anchor="end">5%</text>
+<rect x="570" y="372" width="7.4" height="10" rx="5" fill="#ffe45c"/>
+<text x="804" y="382" font-size="14" fill="#fff" text-anchor="end">4%</text>
 <text x="36" y="418" font-size="12" fill="#9aa7d6" >Languages and commit times come from my public repositories. Times are IST.</text>
 </svg>
