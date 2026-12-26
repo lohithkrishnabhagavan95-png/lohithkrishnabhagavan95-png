@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+.d{animation:fly 11s cubic-bezier(.45,0,.2,1) infinite}
+.p{transform-box:fill-box;transform-origin:center;animation:spin .18s linear infinite alternate}
+.b{opacity:0;animation:beam 11s ease infinite}
+@keyframes fly{0%{transform:translate(-90px,212px)}22%{transform:translate(150px,232px)}30%,42%{transform:translate(134px,238px)}52%{transform:translate(130px,299px)}62%,86%{transform:translate(134px,360px)}100%{transform:translate(930px,190px)}}
+@keyframes spin{from{transform:scaleX(1)}to{transform:scaleX(.25)}}
+@keyframes beam{0%,28%{opacity:0}32%,44%{opacity:.35}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.d,.p,.b{animation:none}.d{transform:translate(134px,360px)}}
+</style>
+<clipPath id="c"><rect width="840" height="430" rx="14"/></clipPath><g clip-path="url(#c)"><rect width="840" height="430" fill="#0d1a42"/><rect y="205" width="840" height="225" fill="#101f4f"/>
+<path stroke="#2b3d7d" d="M-3780.0 440.7L0.0 228.6M-3480.0 440.7L30.0 228.6M-3180.0 440.7L60.0 228.6M-2880.0 440.7L90.0 228.6M-2580.0 440.7L120.0 228.6M-2280.0 440.7L150.0 228.6M-1980.0 440.7L180.0 228.6M-1680.0 440.7L210.0 228.6M-1380.0 440.7L240.0 228.6M-1080.0 440.7L270.0 228.6M-780.0 440.7L300.0 228.6M-480.0 440.7L330.0 228.6M-180.0 440.7L360.0 228.6M120.0 440.7L390.0 228.6M420.0 440.7L420.0 228.6M720.0 440.7L450.0 228.6M1020.0 440.7L480.0 228.6M1320.0 440.7L510.0 228.6M1620.0 440.7L540.0 228.6M1920.0 440.7L570.0 228.6M2220.0 440.7L600.0 228.6M2520.0 440.7L630.0 228.6M2820.0 440.7L660.0 228.6M3120.0 440.7L690.0 228.6M3420.0 440.7L720.0 228.6M3720.0 440.7L750.0 228.6M4020.0 440.7L780.0 228.6M4320.0 440.7L810.0 228.6M4620.0 440.7L840.0 228.6M0.0 411.2L840.0 411.2M0.0 378.7L840.0 378.7M0.0 344.8L840.0 344.8M0.0 315.0L840.0 315.0M0.0 287.5L840.0 287.5M0.0 260.0L840.0 260.0M0.0 228.6L840.0 228.6"/>
+<text x="36" y="68" font-size="42" fill="#fff" font-weight="700">Lohith Krishna Bhagavan</text>
+<text x="36" y="106" font-size="23" fill="#ffe45c" >Software engineer, agentic AI and DevOps</text>
+<polygon points="121.0,344.8 202.9,344.8 150.3,378.7 48.6,378.7" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="124.0,348.3 187.0,348.3 145.9,373.6 71.9,373.6" fill="#0a1230" stroke="#0a1230" stroke-width=".5"/>
+<polygon points="127.2,352.0 138.0,352.0 130.6,355.9 119.5,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="148.7,352.0 159.5,352.0 152.6,355.9 141.6,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="159.5,352.0 170.2,352.0 163.7,355.9 152.6,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="130.6,355.9 141.6,355.9 134.1,359.9 122.7,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="152.6,355.9 163.7,355.9 156.8,359.9 145.4,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="134.1,359.9 145.4,359.9 137.8,364.2 126.2,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="145.4,359.9 156.8,359.9 149.5,364.2 137.8,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="126.2,364.2 137.8,364.2 129.8,368.8 117.8,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<text x="134" y="408" font-size="17" fill="#ffe45c" text-anchor="middle" font-weight="700">PolicyPal</text>
+<polygon points="250.0,344.8 331.9,344.8 310.6,378.7 208.9,378.7" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="256.3,348.3 319.2,348.3 301.5,373.6 227.4,373.6" fill="#0a1230" stroke="#0a1230" stroke-width=".5"/>
+<polygon points="258.7,355.9 269.8,355.9 265.7,359.9 254.4,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="269.8,355.9 280.8,355.9 277.0,359.9 265.7,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="280.8,355.9 291.8,355.9 288.4,359.9 277.0,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="291.8,355.9 302.9,355.9 299.7,359.9 288.4,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="254.4,359.9 265.7,359.9 261.4,364.2 249.8,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="288.4,359.9 299.7,359.9 296.4,364.2 284.7,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="249.8,364.2 261.4,364.2 256.9,368.8 244.9,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="273.1,364.2 284.7,364.2 280.9,368.8 268.9,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<text x="277" y="408" font-size="17" fill="#c3cdf2" text-anchor="middle">Albatross</text>
+<polygon points="379.1,344.8 460.9,344.8 470.8,378.7 369.2,378.7" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="388.5,348.3 451.5,348.3 457.0,373.6 383.0,373.6" fill="#0a1230" stroke="#0a1230" stroke-width=".5"/>
+<polygon points="420.0,352.0 430.8,352.0 431.0,355.9 420.0,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="430.8,352.0 441.5,352.0 442.1,355.9 431.0,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="420.0,355.9 431.0,355.9 431.3,359.9 420.0,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="431.0,355.9 442.1,355.9 442.7,359.9 431.3,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="420.0,359.9 431.3,359.9 431.7,364.2 420.0,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="396.7,364.2 408.3,364.2 408.0,368.8 396.0,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="408.3,364.2 420.0,364.2 420.0,368.8 408.0,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="431.7,364.2 443.3,364.2 444.0,368.8 432.0,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<text x="420" y="408" font-size="17" fill="#c3cdf2" text-anchor="middle">LKB Orbit</text>
+<polygon points="508.1,344.8 590.0,344.8 631.1,378.7 529.4,378.7" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="520.8,348.3 583.7,348.3 612.6,373.6 538.5,373.6" fill="#0a1230" stroke="#0a1230" stroke-width=".5"/>
+<polygon points="534.1,352.0 544.9,352.0 548.2,355.9 537.1,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="566.4,352.0 577.1,352.0 581.3,355.9 570.2,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="537.1,355.9 548.2,355.9 551.6,359.9 540.3,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="570.2,355.9 581.3,355.9 585.6,359.9 574.3,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="551.6,359.9 563.0,359.9 566.9,364.2 555.3,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="555.3,364.2 566.9,364.2 571.1,368.8 559.1,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="566.9,364.2 578.6,364.2 583.1,368.8 571.1,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<text x="563" y="408" font-size="17" fill="#c3cdf2" text-anchor="middle">QR Ordering</text>
+<polygon points="637.1,344.8 719.0,344.8 791.4,378.7 689.7,378.7" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="653.0,348.3 716.0,348.3 768.1,373.6 694.1,373.6" fill="#0a1230" stroke="#0a1230" stroke-width=".5"/>
+<polygon points="680.5,352.0 691.3,352.0 698.4,355.9 687.4,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="702.0,352.0 712.8,352.0 720.5,355.9 709.4,355.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="687.4,355.9 698.4,355.9 705.9,359.9 694.6,359.9" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="683.2,359.9 694.6,359.9 702.2,364.2 690.5,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="717.3,359.9 728.6,359.9 737.2,364.2 725.5,364.2" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="690.5,364.2 702.2,364.2 710.2,368.8 698.3,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="702.2,364.2 713.8,364.2 722.2,368.8 710.2,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<polygon points="713.8,364.2 725.5,364.2 734.2,368.8 722.2,368.8" fill="#f2f5ff" stroke="#f2f5ff" stroke-width=".5"/>
+<text x="706" y="408" font-size="17" fill="#c3cdf2" text-anchor="middle">DermAI</text>
+<polygon class="b" points="134,225 49,379 150,379 203,345" fill="#ffe45c"/>
+<g class="d"><g transform="scale(.66) translate(-360 -103)">
+<path d="M298 66H422M344 88L334 102M376 88L386 102M326 102H342M378 102H394M298 66V54M422 66V54" stroke="#f2f5ff" stroke-width="5" stroke-linecap="round"/>
+<rect x="332" y="58" width="56" height="32" rx="11" fill="#ffe45c"/><circle cx="360" cy="78" r="6" fill="#0d1a42"/>
+<rect class="p" x="266" y="49" width="64" height="5" rx="2.5" fill="#9fb2ff"/><rect class="p" x="390" y="49" width="64" height="5" rx="2.5" fill="#9fb2ff"/></g></g></g></svg>

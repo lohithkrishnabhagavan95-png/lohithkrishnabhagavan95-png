@@ -1,23 +1,33 @@
-name: Update profile
+name: Run profile
 on:
-  schedule: [{ cron: "30 2 * * *" }]
+  schedule: [{ cron: "30 2,8,14,20 * * *" }]
+  issues: { types: [opened] }
   workflow_dispatch:
   push: { branches: [main] }
 permissions:
   contents: write
-concurrency: update
+  issues: write
+concurrency: profile
 jobs:
-  update:
+  run:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'fly:')
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
       - run: python3 update.py
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-      - run: |
-          git diff --quiet && exit 0
+      - name: Publish
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update stats and activity"
-          git push
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -qm "Run profile"
+          git pull -q --rebase && git push -q
+      - name: Answer pilots
+        run: |
+          while IFS=$'\t' read -r number reply; do
+            gh issue close "$number" --comment "$reply" < /dev/null
+          done < replies.tsv

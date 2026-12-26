@@ -1,45 +1,64 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="👋">, I'm Lohith Krishna Bhagavan</h1>
-<h3 align="center">Software engineer and UI/UX designer</h3>
+<img src="./assets/hero.svg" width="100%" alt="Lohith Krishna Bhagavan. Software engineer, agentic AI and DevOps. A drone flies over five ArUco markers, one per project, and lands on the current one.">
 
-<p align="center">
-<a href="https://github.com/lohithkrishnabhagavan95-png?tab=followers"><img src="https://img.shields.io/github/followers/lohithkrishnabhagavan95-png?label=Follow&style=social" alt="Follow on GitHub"></a>
-<a href="https://portfolio-beta-orpin-99.vercel.app"><img src="https://img.shields.io/badge/Portfolio-visit-1d37c9?style=flat&logo=googlechrome&logoColor=white" alt="Visit my portfolio"></a>
-<a href="https://portfolio-beta-orpin-99.vercel.app/Lohith_Krishna_Bhagavan_Resume.pdf"><img src="https://img.shields.io/badge/Résumé-PDF-1d37c9?style=flat" alt="Résumé, PDF"></a>
-</p>
+I build AI agents, the products around them and the pipelines that ship them. I like agents that check their own work, and systems that say so when something breaks.
 
-<p align="center"><img src="./assets/landing.svg" width="720" alt="Animation of a drone descending onto a landing marker, after my Precision Landing project"></p>
+[Portfolio](https://portfolio-beta-orpin-99.vercel.app) · [Résumé](https://portfolio-beta-orpin-99.vercel.app/Lohith_Krishna_Bhagavan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/lohtith)
 
-<p align="center">
-I design and build websites, learning platforms, ordering systems and AI agents.<br>
-B.Tech in Computer Science Engineering, GITAM. 3rd place, AI Hackathon 2025.
-</p>
+## Fly the drone
 
-<h3 align="center">Connect with me</h3>
+Every marker above is a project. Pick one, submit the issue it opens, and a workflow flies the drone there, signs your name and closes the issue.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/lohtith"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="LinkedIn"></a>
-<br>or use the <a href="https://portfolio-beta-orpin-99.vercel.app/#contact">contact form on my portfolio</a>
-</p>
+<!--START_SECTION:flight-->
+The drone is on **PolicyPal**. Nobody has flown it yet, so flight 1 is open.
+<!--END_SECTION:flight-->
 
-<h3 align="center">Languages and frameworks I work with</h3>
+| Project | What it does | The decision behind it | |
+|---|---|---|---|
+| [**PolicyPal**](https://github.com/lohithkrishnabhagavan95-png/policypal) | Answers questions about insurance policies and highlights the clause it used | The agent grades its own retrieval and answer, then rewrites the question and retries if either is weak | [Fly here](https://github.com/lohithkrishnabhagavan95-png/lohithkrishnabhagavan95-png/issues/new?title=fly%3A+policypal&body=Submit+this+issue+to+launch.) |
+| [**Albatross**](https://github.com/lohithkrishnabhagavan95-png/Albatross) | Lets any AI model operate a Windows PC | One action protocol, so Claude, GPT, Gemini or a local model can be swapped freely | [Fly here](https://github.com/lohithkrishnabhagavan95-png/lohithkrishnabhagavan95-png/issues/new?title=fly%3A+albatross&body=Submit+this+issue+to+launch.) |
+| [**LKB Orbit**](https://github.com/lohithkrishnabhagavan95-png/LKB-Orbit) | Converts files from a radial menu at the cursor | Runs offline and never modifies the original file | [Fly here](https://github.com/lohithkrishnabhagavan95-png/lohithkrishnabhagavan95-png/issues/new?title=fly%3A+orbit&body=Submit+this+issue+to+launch.) |
+| [**QR Ordering**](https://github.com/lohithkrishnabhagavan95-png/restaurant-qr-ordering) | Table ordering, kitchen screen and bills for restaurants | Prices come from the sheet, and a bill counts as paid only after Razorpay confirms it | [Fly here](https://github.com/lohithkrishnabhagavan95-png/lohithkrishnabhagavan95-png/issues/new?title=fly%3A+qr-ordering&body=Submit+this+issue+to+launch.) |
+| [**DermAI**](https://github.com/lohithkrishnabhagavan95-png/DermAI) | Student demo that suggests a skin lesion type from a photo | The model runs in the browser, and the README lists what is not safe for real patients | [Fly here](https://github.com/lohithkrishnabhagavan95-png/lohithkrishnabhagavan95-png/issues/new?title=fly%3A+dermai&body=Submit+this+issue+to+launch.) |
 
-<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,python,java,c,html,css,react,nextjs,tailwind,nodejs,flask&perline=12" alt="TypeScript, JavaScript, Python, Java, C, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Flask"></p>
+## In production
 
-<h3 align="center">Tools I use</h3>
+Sites I built or helped build, checked four times a day. Rakhi Wheels is a team project with Pavan Lanka.
 
-<p align="center"><img src="https://skillicons.dev/icons?i=figma,vscode,git,github,docker,postgres,mongodb,tensorflow,pytorch,opencv,ros,arduino&perline=12" alt="Figma, VS Code, Git, GitHub, Docker, PostgreSQL, MongoDB, TensorFlow, PyTorch, OpenCV, ROS, Arduino"></p>
+<!--START_SECTION:services-->
+| Site | Now | Response | Last 7 days |
+|---|---|---|---|
+| [AKCCEL](https://akccel.com) | 🟢 up | 297 ms | 1 of 1 checks passed |
+| [Box of Biryani](https://boxofbiryani.in) | 🟢 up | 344 ms | 1 of 1 checks passed |
+| [AccelUAV](https://acceluav.in) | 🟢 up | 344 ms | 1 of 1 checks passed |
+| [Rakhi Wheels](https://rakhi-wheels.vercel.app) | 🟢 up | 219 ms | 1 of 1 checks passed |
+| [Portfolio](https://portfolio-beta-orpin-99.vercel.app) | 🟢 up | 235 ms | 1 of 1 checks passed |
+<!--END_SECTION:services-->
 
-## My magnum opus
+## This page runs itself
 
-- [PolicyPal](https://github.com/lohithkrishnabhagavan95-png/policypal) - Ask about an insurance policy and see the exact clause behind the answer
-- [Albatross](https://github.com/lohithkrishnabhagavan95-png/Albatross) - Lets any AI model operate a Windows PC
-- [LKB Orbit](https://github.com/lohithkrishnabhagavan95-png/LKB-Orbit) - Drag a file, hold Shift, drop it on a format to convert it offline
-- [Restaurant QR Ordering](https://github.com/lohithkrishnabhagavan95-png/restaurant-qr-ordering) - Table ordering, kitchen screen and bills in one n8n workflow
-- [DermAI](https://github.com/lohithkrishnabhagavan95-png/DermAI) - Student demo that suggests a skin lesion type from a photo
+The last run, as it happened. It is [one Python file](./update.py) and [one workflow](./.github/workflows/update.yml), with no dependencies and no AI model involved.
 
-**Live sites:** [AKCCEL](https://akccel.com) · [Box of Biryani](https://boxofbiryani.in) · [AccelUAV](https://acceluav.in) · [Rakhi Wheels](https://rakhi-wheels.vercel.app) (with Pavan Lanka)
+<!--START_SECTION:log-->
+```text
+run      27 Dec 2026, 00:02 IST
+observe  7 public repos, 5 live sites, 0 flight requests
+plan     no new requests, hold on PolicyPal
+act      redraw the field and stats, rewrite this page
+verify   images are valid, 5 of 5 sites answered
+```
+<!--END_SECTION:log-->
 
-## Recent activity
+## What I work with
+
+**Agents:** LangGraph, LangChain, Chroma, Ollama, n8n, Hugging Face, OpenCV
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,c,react,nextjs,nodejs,flask,tensorflow,pytorch,opencv&perline=12" alt="Python, TypeScript, JavaScript, Java, C, React, Next.js, Node.js, Flask, TensorFlow, PyTorch, OpenCV">
+
+**Shipping and running:** Docker, AWS, Linux, GitHub Actions, Vercel, PostgreSQL
+
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,githubactions,vercel,postgres,mongodb,git,github,ros,raspberrypi,arduino&perline=12" alt="Docker, AWS, Linux, GitHub Actions, Vercel, PostgreSQL, MongoDB, Git, GitHub, ROS, Raspberry Pi, Arduino">
+
+## Lately
 
 <!--START_SECTION:activity-->
 1. Merged PR [#3](https://github.com/lohithkrishnabhagavan95-png/Portfolio/pull/3) in [Portfolio](https://github.com/lohithkrishnabhagavan95-png/Portfolio)
@@ -47,8 +66,4 @@ B.Tech in Computer Science Engineering, GITAM. 3rd place, AI Hackathon 2025.
 3. Merged PR [#1](https://github.com/lohithkrishnabhagavan95-png/Portfolio/pull/1) in [Portfolio](https://github.com/lohithkrishnabhagavan95-png/Portfolio)
 <!--END_SECTION:activity-->
 
-## My coding habits
-
-<p align="center"><img src="./assets/stats.svg" width="840" alt="Contribution calendar, most used languages and the times of day I commit"></p>
-
-<p align="center">Like something here? A ⭐ on the repository helps.</p>
+<img src="./assets/stats.svg" width="100%" alt="Contribution calendar, most used languages and the times of day I commit">
