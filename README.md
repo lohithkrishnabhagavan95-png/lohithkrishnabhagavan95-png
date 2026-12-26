@@ -27,11 +27,11 @@ Sites I built or helped build, checked four times a day. Rakhi Wheels is a team 
 <!--START_SECTION:services-->
 | Site | Now | Response | Last 7 days |
 |---|---|---|---|
-| [AKCCEL](https://akccel.com) | 🟢 up | 297 ms | 1 of 1 checks passed |
-| [Box of Biryani](https://boxofbiryani.in) | 🟢 up | 344 ms | 1 of 1 checks passed |
-| [AccelUAV](https://acceluav.in) | 🟢 up | 344 ms | 1 of 1 checks passed |
-| [Rakhi Wheels](https://rakhi-wheels.vercel.app) | 🟢 up | 219 ms | 1 of 1 checks passed |
-| [Portfolio](https://portfolio-beta-orpin-99.vercel.app) | 🟢 up | 235 ms | 1 of 1 checks passed |
+| [AKCCEL](https://akccel.com) | 🟢 up | 234 ms | 2 of 2 checks passed |
+| [Box of Biryani](https://boxofbiryani.in) | 🟢 up | 254 ms | 2 of 2 checks passed |
+| [AccelUAV](https://acceluav.in) | 🟢 up | 75 ms | 2 of 2 checks passed |
+| [Rakhi Wheels](https://rakhi-wheels.vercel.app) | 🟢 up | 49 ms | 2 of 2 checks passed |
+| [Portfolio](https://portfolio-beta-orpin-99.vercel.app) | 🟢 up | 155 ms | 2 of 2 checks passed |
 <!--END_SECTION:services-->
 
 ## This page runs itself
@@ -40,7 +40,7 @@ The last run, as it happened. It is [one Python file](./update.py) and [one work
 
 <!--START_SECTION:log-->
 ```text
-run      27 Dec 2026, 00:02 IST
+run      27 Dec 2026, 00:03 IST
 observe  7 public repos, 5 live sites, 0 flight requests
 plan     no new requests, hold on PolicyPal
 act      redraw the field and stats, rewrite this page
